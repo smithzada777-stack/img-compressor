@@ -1,0 +1,51 @@
+:root {
+  --bg-color: #0d0d0d;
+  --card-bg: #1a1a1a;
+  --text-color: #ffffff;
+  --accent-color: #e50914;
+  /* Netflix-like red */
+  --accent-hover: #b20710;
+  --border-radius: 16px;
+  --spacing: 20px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+#root {
+  width: 100%;
+  max-width: 1000px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  transition: all 0.2s;
+}
+
+/* Mobile adjustments for body */
+@media (max-width: 768px) {
+  body {
+    padding: 20px 15px;
+  }
+}
